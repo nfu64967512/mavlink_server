@@ -1,0 +1,18 @@
+# ==== Core networking ====
+websockets~=12.0
+
+# ==== MAVLink ====
+pymavlink~=2.4.41
+pyserial~=3.5
+
+# ==== UI (Qt) & Charts ====
+# 若你只跑 headless server，可將下面兩行註解掉
+PySide6~=6.6.3
+pyqtgraph~=0.13.3
+
+# ==== System metrics (CPU/Mem 折線圖) ====
+psutil~=5.9.8
+
+# ==== (可選) 避免在 Py3.8 上裝到不相容的新版 numpy ====
+# pyqtgraph 會依賴 numpy；為了 Py3.8 穩定性，可鎖在 <2
+numpy<2.0
